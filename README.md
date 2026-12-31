@@ -1,4 +1,4 @@
-# Projekt-Launcher (Beta)
+# MccMee Codebase (Beta)
 
 Testversion für Freunde. Lädt Spiele und Projekte, hält sie aktuell und startet sie.
 Test version for friends. Downloads games and projects, keeps them up to date and starts them.
